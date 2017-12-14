@@ -1,6 +1,3 @@
-# Networks
-
-
 umm先回头写一下`Natural emergence of clusters and bursts in Network evolution`的一个report. 
 
 无意中发现了作者Bagrow的个人主页，发现他正在招机器学习、复杂网络的博士。看他的cv觉得这人很有特点。全物理背景，后来一直在做各种复杂网络的问题。或许以后可以给他发发邮件咨询一些问题。
