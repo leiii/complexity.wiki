@@ -10,7 +10,7 @@ Characterizing the local density fluctuations in a many-body system represents a
 
 Of particular importance in this regard is the notion of hyperuniformity in a point pattern or many-particle configuration. A hyperuniform configuration is one in which the number variance $\sigma^{2}$ associated with the number of points (particles) in some local observation window grows more slowly than the window volume as the size of the window increases.
 
-In the case of a spherical window of radius $R$ in d-dimensional Euclidean space $R^{d}$ (see figure), hyperuniformity means that the number variance $\simga^{2}(R)) grows more slowly than $R^{d}$. This implies that hyperuniform point patterns are characterized by vanishing infinite-wavelength density fluctuations (when appropriately scaled) and encompass all crystals, quasicrystals, and special disordered many-particle systems [1].
+In the case of a spherical window of radius $R$ in d-dimensional Euclidean space $R^{d}$ (see figure), hyperuniformity means that the number variance $\sigma^{2}(R)$ grows more slowly than $R^{d}$. This implies that hyperuniform point patterns are characterized by vanishing infinite-wavelength density fluctuations (when appropriately scaled) and encompass all crystals, quasicrystals, and special disordered many-particle systems [1].
 
 The degree to which large-scale density fluctuations are suppressed enables one to rank order crystals, quasicrystals and the aforementioned special disordered systems [1,2].
 
@@ -24,6 +24,6 @@ Hyperuniform random media do not possess infinite-wavelength volume fraction flu
 
 Figure 1 shows typical periodic and nonperiodic point patterns and two-phase media along with the corresponding observation windows.
 
-[Figure 1](https://docs.google.com/uc?id=0B1EGhP8Z-3DhbmQ2R09YOTFoaU0&export=download)
+![Figure 1](https://docs.google.com/uc?id=0B1EGhP8Z-3DhbmQ2R09YOTFoaU0&export=download)
 
 Upper: schematics indicating an observation window for a periodic point pattern (left) and a periodic heterogeneous medium (right) obtained by decorating the point pattern with circles. Lower: schematics for a disordered point pattern (left) and the corresponding disordered heterogeneous medium (right).
