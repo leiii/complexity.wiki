@@ -21,6 +21,7 @@ In the ER random graph procedure, r=1/2 is a special point, corresponding to a p
 
 Researchers have looked to Achlioptas processes to determine whether introducing choice (i.e., the selection rule) can fundamentally change the character of the percolation transition. Before the work of Achliotpas et al., there was apparently already evidence that bounded-size rules always give rise to continuous, second-order transitions, as in the ER model [3]. However, in 2009, Achliotpas et al. reported numerical evidence that the product rule results in a first-order phase transition, with an apparently discontinuous jump of the fraction of nodes in the giant component. This is "explosive percolation" that they refer to in their title. Here's a figure from their paper which compares component fraction C/N in ER network generation to Achlioptas processes with a bounded-size rule with K=1 (labeled BF) and with the product rule (labeled PR) [1]:
 
+![Explosive Percolation](https://qph.fs.quoracdn.net/main-qimg-4fcb3e88bc423fb17e6354555d7b341b)
 
 It's worth noting that both the bounded-size rule and product rule attempt to suppress the formation of large components, so it's unsurprising that the transitions in these models are shifted to r>1/2. The more interesting question is whether there's a true discontinuity in the N→∞ limit.
 
