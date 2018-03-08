@@ -11,9 +11,9 @@ TL;DR: An Achlioptas process is a generalization of a common procedure of formin
 Suppose we begin with a graph of N isolated nodes and then incrementally build a network from there. In one common procedure for generating an Erdös-Rényi (ER) random graph, we choose two nodes at random and add a link between them. To get an ER random graph where the mean degree is 2r, we simply repeat this procedure until we've added rN links to our network. 
 
 In an Achlioptas process, we instead randomly choose k pairs of nodes. The most common and simplest choice is k=2. With two randomly chosen links in hand, we then use some rule to decide between them. If we make this decision randomly, we would again recover an ER random graph. However, we can also consider a variety of non-random selection rules. Many of these are formulated in terms of the component sizes connected by each proposed link. For example, we can choose to:
-* minimize the sum of the component sizes connected by the links (a.k.a. a sum rule).
-* minimize the product of the component sizes connected by the links (a.k.a. a product rule).
-* choose the first randomly selected pair if it connects two components of size K or smaller, otherwise choose the second randomly selected pair (a.k.a. a bounded-size rule).
+* minimize the sum of the component sizes connected by the links (a.k.a. a **sum rule** [加法法则]).
+* minimize the product of the component sizes connected by the links (a.k.a. a **product rule** [乘积法则]).
+* choose the first randomly selected pair if it connects two components of size K or smaller, otherwise choose the second randomly selected pair (a.k.a. a **bounded-size rule** ).
 
 ### Percolation in Achlioptas processes
 
@@ -26,9 +26,9 @@ It's worth noting that both the bounded-size rule and product rule attempt to su
 
 In 2011, Riordan and Warnke published a proof that the transition in the process considered by Achlioptas et al. actually must be continuous in N→∞ limit [4]. The numerical results above are, therefore, misleading due to finite-size effects. Very recently, Waagen and D'Souza have put out a preprint identifying a process that recovers discontinuity by allowing the size of the candidate set of randomly chosen links to grow with system size [5]. I haven't had the chance to read either of these papers yet, but it seems like Achlioptas processes and their generalizations constitute an active area of study where researchers are probing the different types of critical behavior that can arise in random graph generation.
 
-* [1] D. Achlioptas, R.M. D'Souza, and J. Spencer. Explosive Percolation in Random Networks. Science. 323: 1453 (2009).
-* [2] E. Ben-Naim, P. L. Krapivsky, and S. Redner. Fundamental Kinetic Processes. Chapter 10: Complex Networks.
+* [1] D. Achlioptas, R.M. D'Souza, and J. Spencer. Explosive Percolation in Random Networks. Science. 323: 1453 (2009). [Link](http://science.sciencemag.org/content/323/5920/1453)
+* [2] E. Ben-Naim, P. L. Krapivsky, and S. Redner. Fundamental Kinetic Processes. Chapter 10: Complex Networks. [Link](https://physics.bu.edu/~redner/542/book/networks.pdf)
 * [3] J. Spencer and N. Wormald. Combinatorica. 27: 587 (2007).
-* [4] O. Riordan and L. Warnke. [1102.5306] Achlioptas process phase transitions are continuous.
-* [5] A. Waagen and R.M. D'Souza. [1411.4527] Given enough choice, simple local rules percolate discontinuously.
+* [4] O. Riordan and L. Warnke. [1102.5306] Achlioptas process phase transitions are continuous. [Link](https://arxiv.org/abs/1102.5306)
+* [5] A. Waagen and R.M. D'Souza. [1411.4527] Given enough choice, simple local rules percolate discontinuously. [Link](https://arxiv.org/abs/1411.4527)
 
