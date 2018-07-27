@@ -1,4 +1,15 @@
-Maplotlib makers
+### Colors
+
+https://matplotlib.org/tutorials/colors/colormaps.html
+
+![](https://matplotlib.org/_images/sphx_glr_colormaps_001.png)
+![](https://matplotlib.org/_images/sphx_glr_colormaps_002.png)
+![](https://matplotlib.org/_images/sphx_glr_colormaps_003.png)
+![](https://matplotlib.org/_images/sphx_glr_colormaps_004.png)
+![](https://matplotlib.org/_images/sphx_glr_colormaps_005.png)
+![](https://matplotlib.org/_images/sphx_glr_colormaps_006.png)
+
+### Makers
 
 ```
 import matplotlib.pylab as plt
